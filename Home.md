@@ -1,0 +1,1 @@
+This Wiki provides instructions on how to annotate in your local machine creating files interoperable with WoPoss. 
